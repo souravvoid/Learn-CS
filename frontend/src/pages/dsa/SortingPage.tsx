@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import TopicHeader from '../../components/common/TopicHeader';
 
 type Tab = 'concept' | 'visualize' | 'code' | 'quiz';
 
@@ -79,10 +80,7 @@ export default function SortingPage() {
 
   return (
     <div className="max-w-4xl">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Sorting Algorithms</h1>
-        <p className="text-gray-600">Techniques to arrange elements in a specific order.</p>
-      </div>
+      <TopicHeader title="Sorting Algorithms" description="Techniques to arrange elements in a specific order." />
 
       <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
         <div className="border-b border-gray-200">

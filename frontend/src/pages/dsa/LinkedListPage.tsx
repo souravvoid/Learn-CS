@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import TopicHeader from '../../components/common/TopicHeader';
 
 type Tab = 'concept' | 'visualize' | 'code' | 'quiz';
 
@@ -41,10 +42,7 @@ export default function LinkedListPage() {
 
   return (
     <div className="max-w-4xl">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Linked List</h1>
-        <p className="text-gray-600">A linear data structure where elements are stored in nodes, each pointing to the next.</p>
-      </div>
+      <TopicHeader title="Linked List" description="A linear data structure where elements are stored in nodes, each pointing to the next." />
 
       <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
         <div className="border-b border-gray-200">

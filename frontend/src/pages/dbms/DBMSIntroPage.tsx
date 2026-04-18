@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import TopicHeader from '../../components/common/TopicHeader';
 
 type Tab = 'concept' | 'visualize' | 'code' | 'quiz';
 
@@ -22,10 +23,7 @@ export default function DBMSIntroPage() {
 
   return (
     <div className="max-w-4xl">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Introduction to DBMS</h1>
-        <p className="text-gray-600">Database Management Systems store and manage data efficiently.</p>
-      </div>
+      <TopicHeader title="Introduction to DBMS" description="Database Management Systems store and manage data efficiently." />
 
       <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
         <div className="border-b border-gray-200">

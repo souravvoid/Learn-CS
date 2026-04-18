@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import TopicHeader from '../../components/common/TopicHeader';
 
 type Tab = 'concept' | 'visualize' | 'code' | 'quiz';
 
@@ -43,10 +44,7 @@ export default function StackPage() {
 
   return (
     <div className="max-w-4xl">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Stack</h1>
-        <p className="text-gray-600">A linear data structure that follows LIFO (Last In, First Out) principle.</p>
-      </div>
+      <TopicHeader title="Stack" description="A linear data structure that follows LIFO (Last In, First Out) principle." />
 
       <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
         <div className="border-b border-gray-200">
