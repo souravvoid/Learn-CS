@@ -59,8 +59,8 @@ def get_topic_progress(
 @router.put("/{topic_id}", response_model=dict)
 def update_topic_progress(
     topic_id: str,
-    subject: str = Query(...),
     update_data: ProgressUpdate,
+    subject: str = Query(...),
     current_user: User = Depends(get_current_active_user),
     db: Session = Depends(get_db)
 ):
